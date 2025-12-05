@@ -6,7 +6,6 @@ Aplikasi mobile sederhana menggunakan **React Native + Expo** untuk mengambil fo
 - Ambil foto dengan kamera
 - Simpan foto ke galeri internal app
 - Hapus foto dengan popup konfirmasi
-- Splash screen custom
 - Tab navigation (Camera & Gallery)
 - Safe area support (tidak ketutup navigation bar Android/iOS)
 
